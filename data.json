@@ -3,11 +3,11 @@
   "ticker": "005930.KS",
   "sample": false,
   "currentPrice": 201000,
-  "vwap1w": 189461,
-  "vwap1m": 193873,
-  "vwap2m": 210508,
-  "vwap3m": 227054,
-  "basePrice": 197947,
+  "vwap1w": 189290,
+  "vwap1m": 193847,
+  "vwap2m": 210526,
+  "vwap3m": 227090,
+  "basePrice": 197888,
   "history": [
     {
       "date": "2026-09-04",
@@ -254,5 +254,5 @@
       "close": 201000
     }
   ],
-  "updatedAt": "2026-12-03T11:56:38.758745+00:00"
+  "updatedAt": "2026-12-04T18:16:51.789809+00:00"
 }
